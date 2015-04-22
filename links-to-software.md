@@ -10,6 +10,7 @@ __vlFeat__
 
 __openCV__
 (http://www.opencv.org)
+- [kalman filter](http://docs.opencv.org/2.4.10/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=kalman#KalmanFilter)
 
 
 [Image Based Indoor Navigation](https://aaltodoc.aalto.fi/bitstream/handle/123456789/14046/master_noreikis_marius_2014.pdf)
