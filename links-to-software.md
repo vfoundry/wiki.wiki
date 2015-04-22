@@ -8,5 +8,8 @@ __vlFeat__
 (http://www.vlfeat.org/about.html)
 
 
+__openCV__
+(http://www.opencv.org)
+
 
 [Image Based Indoor Navigation](https://aaltodoc.aalto.fi/bitstream/handle/123456789/14046/master_noreikis_marius_2014.pdf)
