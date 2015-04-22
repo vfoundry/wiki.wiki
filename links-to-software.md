@@ -10,8 +10,8 @@ __vlFeat__
 
 __openCV__
 (http://www.opencv.org)
-- [kalman filter]  
-- [bundle adjustment]  (http://docs.opencv.org/2.4.10/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=kalman#KalmanFilter)
+- [kalman filter]  (http://docs.opencv.org/2.4.10/modules/video/doc/motion_analysis_and_object_tracking.html?highlight=kalman#KalmanFilter)   
+- [bundle adjustment](http://docs.opencv.org/2.4.10/modules/stitching/doc/motion_estimation.html?highlight=bundle#detail-bundleadjusterbase)  
 
 __sba__
 [sba : A Generic Sparse Bundle Adjustment C/C++ Package Based on the Levenberg-Marquardt Algorithm](http://users.ics.forth.gr/~lourakis/sba/) - I think this is now part of openCV
