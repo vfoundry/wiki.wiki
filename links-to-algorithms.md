@@ -1,0 +1,1 @@
+Kalman Filter vs. Complementary filter (http://letsmakerobots.com/node/29121)
