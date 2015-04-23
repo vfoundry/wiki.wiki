@@ -20,3 +20,8 @@ __sba__
 
 
 [Image Based Indoor Navigation](https://aaltodoc.aalto.fi/bitstream/handle/123456789/14046/master_noreikis_marius_2014.pdf)
+
+
+Guide to Gyros and Accelerometer (http://www.starlino.com/imu_guide.html)
+
+Apple testing patent (http://www.patentlyapple.com/patently-apple/2011/12/apple-provides-a-rare-look-at-their-ios-sensor-testing-equipment.html)
