@@ -23,7 +23,10 @@ __sba__
 
 
 __pcl__
-Point cloud library
+Point cloud library (http://www.pointclouds.org)
+
+(http://www.pointclouds.org/assets/pdf/pcl_icra2011.pdf)
+
 @InProceedings{Rusu_ICRA2011_PCL,
   author    = {Radu Bogdan Rusu and Steve Cousins},
   title     = {{3D is here: Point Cloud Library (PCL)}},
