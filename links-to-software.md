@@ -21,3 +21,14 @@ __sba__
 
 [Image Based Indoor Navigation](https://aaltodoc.aalto.fi/bitstream/handle/123456789/14046/master_noreikis_marius_2014.pdf)
 
+
+__pcl__
+Point cloud library
+@InProceedings{Rusu_ICRA2011_PCL,
+  author    = {Radu Bogdan Rusu and Steve Cousins},
+  title     = {{3D is here: Point Cloud Library (PCL)}},
+  booktitle = {{IEEE International Conference on Robotics and Automation (ICRA)}},
+  month     = {May 9-13},
+  year      = {2011},
+  address   = {Shanghai, China}
+}
