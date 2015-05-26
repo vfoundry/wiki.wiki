@@ -8,6 +8,9 @@ __openCV__
 - [Realtime Computer Vision with OpenCV](http://queue.acm.org/detail.cfm?id=2206309)
 - [openFABMap](http://eprints.qut.edu.au/50317/1/glover_ICRA2012_final.pdf), image-based loop closure detection. Recently this library has been folded in to openCV.  
 
+- [install openCV on OSX10.10]
+(http://blogs.wcode.org/2014/10/howto-install-build-and-use-opencv-macosx-10-10/)
+- [use openCV/OSX with XCode 6.x] (http://blogs.wcode.org/2014/11/howto-setup-xcode-6-1-to-work-with-opencv-libraries/)
 
 __STRUCTURE FROM MOTION__  
 
